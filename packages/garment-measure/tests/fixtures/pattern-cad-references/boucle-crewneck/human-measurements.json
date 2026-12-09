@@ -1,0 +1,402 @@
+[
+  {
+    "panel": 0,
+    "label": "A",
+    "valueIn": 23.5,
+    "kind": "vertical",
+    "start": 26.664314249386543,
+    "end": 50.16432624938654
+  },
+  {
+    "panel": 0,
+    "label": "B",
+    "valueIn": 24.0,
+    "kind": "horizontal",
+    "start": -41.605181,
+    "end": -17.605163
+  },
+  {
+    "panel": 0,
+    "label": "C",
+    "valueIn": 0.5,
+    "kind": "horizontal",
+    "start": -18.105162,
+    "end": -17.605163
+  },
+  {
+    "panel": 0,
+    "label": "D",
+    "valueIn": 9.0,
+    "kind": "horizontal",
+    "start": -34.105177,
+    "end": -25.105168
+  },
+  {
+    "panel": 0,
+    "label": "E",
+    "valueIn": 4.0,
+    "kind": "horizontal",
+    "start": -31.605646,
+    "end": -27.604698
+  },
+  {
+    "panel": 0,
+    "label": "F",
+    "valueIn": 17.0,
+    "kind": "horizontal",
+    "start": -38.105173,
+    "end": -21.105171
+  },
+  {
+    "panel": 0,
+    "label": "G",
+    "valueIn": 22.0,
+    "kind": "horizontal",
+    "start": -40.605174,
+    "end": -18.60517
+  },
+  {
+    "panel": 0,
+    "label": "H",
+    "valueIn": 21.0,
+    "kind": "horizontal",
+    "start": -40.105186,
+    "end": -19.105158
+  },
+  {
+    "panel": 0,
+    "label": "I",
+    "valueIn": 2.75,
+    "kind": "vertical",
+    "start": 26.66358,
+    "end": 29.413582
+  },
+  {
+    "panel": 0,
+    "label": "J",
+    "valueIn": 1.75,
+    "kind": "vertical",
+    "start": 48.41359,
+    "end": 50.163592
+  },
+  {
+    "panel": 0,
+    "label": "K",
+    "valueIn": 8.0,
+    "kind": "vertical",
+    "start": 42.163587,
+    "end": 50.163592
+  },
+  {
+    "panel": 0,
+    "label": "L",
+    "valueIn": 7.5,
+    "kind": "horizontal",
+    "start": -41.605181,
+    "end": -34.105177
+  },
+  {
+    "panel": 0,
+    "label": "M",
+    "valueIn": 3.25,
+    "kind": "vertical",
+    "start": 46.913589,
+    "end": 50.163592
+  },
+  {
+    "panel": 0,
+    "label": "N",
+    "valueIn": 12.75,
+    "kind": "vertical",
+    "start": 29.41358,
+    "end": 42.163587
+  },
+  {
+    "panel": 0,
+    "label": "O",
+    "valueIn": 1.0,
+    "kind": "horizontal",
+    "start": -18.60517,
+    "end": -17.605163
+  },
+  {
+    "panel": 1,
+    "label": "P",
+    "valueIn": 5.5,
+    "kind": "horizontal",
+    "start": 8.890174,
+    "end": 14.390195
+  },
+  {
+    "panel": 1,
+    "label": "Q",
+    "valueIn": 4.5,
+    "kind": "horizontal",
+    "start": 9.389721,
+    "end": 13.890658
+  },
+  {
+    "panel": 1,
+    "label": "R",
+    "valueIn": 0.25,
+    "kind": "vertical",
+    "start": 50.663592,
+    "end": 50.913592
+  },
+  {
+    "panel": 1,
+    "label": "S",
+    "valueIn": 24.0,
+    "kind": "horizontal",
+    "start": -0.359829,
+    "end": 23.640198
+  },
+  {
+    "panel": 1,
+    "label": "T",
+    "valueIn": 24.25,
+    "kind": "vertical",
+    "start": 26.663876649883065,
+    "end": 50.91388864988306
+  },
+  {
+    "panel": 1,
+    "label": "U",
+    "valueIn": 0.5,
+    "kind": "horizontal",
+    "start": -0.359829,
+    "end": 0.140169
+  },
+  {
+    "panel": 1,
+    "label": "V",
+    "valueIn": 16.0,
+    "kind": "horizontal",
+    "start": 3.640177,
+    "end": 19.640192
+  },
+  {
+    "panel": 1,
+    "label": "W",
+    "valueIn": 22.0,
+    "kind": "horizontal",
+    "start": 0.640177,
+    "end": 22.640192
+  },
+  {
+    "panel": 1,
+    "label": "X",
+    "valueIn": 21.0,
+    "kind": "horizontal",
+    "start": 1.140176,
+    "end": 22.140203
+  },
+  {
+    "panel": 1,
+    "label": "Y",
+    "valueIn": 2.75,
+    "kind": "vertical",
+    "start": 26.66358,
+    "end": 29.413582
+  },
+  {
+    "panel": 1,
+    "label": "Z",
+    "valueIn": 12.75,
+    "kind": "vertical",
+    "start": 29.41358,
+    "end": 42.163587
+  },
+  {
+    "panel": 1,
+    "label": "A2",
+    "valueIn": 1.0,
+    "kind": "horizontal",
+    "start": -0.359829,
+    "end": 0.640177
+  },
+  {
+    "panel": 1,
+    "label": "B2",
+    "valueIn": 8.75,
+    "kind": "vertical",
+    "start": 42.163587,
+    "end": 50.913592
+  },
+  {
+    "panel": 1,
+    "label": "C2",
+    "valueIn": 9.25,
+    "kind": "horizontal",
+    "start": -0.359829,
+    "end": 8.890174
+  },
+  {
+    "panel": 1,
+    "label": "D2",
+    "valueIn": 4.0,
+    "kind": "vertical",
+    "start": 46.913589,
+    "end": 50.913592
+  },
+  {
+    "panel": 2,
+    "label": "E2",
+    "valueIn": 28.25,
+    "kind": "vertical",
+    "start": -10.829582,
+    "end": 17.420085
+  },
+  {
+    "panel": 2,
+    "label": "F2",
+    "valueIn": 16.5,
+    "kind": "horizontal",
+    "start": -30.137697,
+    "end": -13.637684
+  },
+  {
+    "panel": 2,
+    "label": "G2",
+    "valueIn": 10.0,
+    "kind": "horizontal",
+    "start": -26.887693,
+    "end": -16.887688
+  },
+  {
+    "panel": 2,
+    "label": "H2",
+    "valueIn": 8.75,
+    "kind": "horizontal",
+    "start": -26.275832,
+    "end": -17.525827
+  },
+  {
+    "panel": 2,
+    "label": "I2",
+    "valueIn": 2.75,
+    "kind": "vertical",
+    "start": -10.829582,
+    "end": -8.07993
+  },
+  {
+    "panel": 2,
+    "label": "J2",
+    "valueIn": 1.5,
+    "kind": "horizontal",
+    "start": -21.387682,
+    "end": -19.887687
+  },
+  {
+    "panel": 2,
+    "label": "K2",
+    "valueIn": 0.5,
+    "kind": "horizontal",
+    "start": -14.137682,
+    "end": -13.637684
+  },
+  {
+    "panel": 2,
+    "label": "L2",
+    "valueIn": 11.75,
+    "kind": "vertical",
+    "start": 5.67008,
+    "end": 17.420085
+  },
+  {
+    "panel": 2,
+    "label": "M2",
+    "valueIn": 6.5,
+    "kind": "horizontal",
+    "start": -30.137697,
+    "end": -23.637689
+  },
+  {
+    "panel": 2,
+    "label": "N2",
+    "valueIn": 10.25,
+    "kind": "vertical",
+    "start": 5.67008,
+    "end": 15.920084
+  },
+  {
+    "panel": 2,
+    "label": "O2",
+    "valueIn": 6.25,
+    "kind": "horizontal",
+    "start": -19.887687,
+    "end": -13.637684
+  },
+  {
+    "panel": 2,
+    "label": "P2",
+    "valueIn": 5.5,
+    "kind": "vertical",
+    "start": 10.420084,
+    "end": 15.920084
+  },
+  {
+    "panel": 2,
+    "label": "Q2",
+    "valueIn": 7.75,
+    "kind": "vertical",
+    "start": 9.670082,
+    "end": 17.420085
+  },
+  {
+    "panel": 2,
+    "label": "R2",
+    "valueIn": 1.5,
+    "kind": "vertical",
+    "start": 15.920084,
+    "end": 17.420085
+  },
+  {
+    "panel": 2,
+    "label": "S2",
+    "valueIn": 3.75,
+    "kind": "horizontal",
+    "start": -23.637689,
+    "end": -19.887687
+  },
+  {
+    "panel": 2,
+    "label": "T2",
+    "valueIn": 13.75,
+    "kind": "vertical",
+    "start": -8.079932,
+    "end": 5.67008
+  },
+  {
+    "panel": 2,
+    "label": "U2",
+    "valueIn": 3.25,
+    "kind": "horizontal",
+    "start": -30.137697,
+    "end": -26.887693
+  },
+  {
+    "panel": 3,
+    "label": "V2",
+    "valueIn": 16.25,
+    "kind": "horizontal",
+    "start": -3.086199,
+    "end": 13.16381
+  },
+  {
+    "panel": 3,
+    "label": "W2",
+    "valueIn": 3.25,
+    "kind": "vertical",
+    "start": 6.430468,
+    "end": 9.680472
+  },
+  {
+    "panel": 3,
+    "label": "X2",
+    "valueIn": 1.5,
+    "kind": "vertical",
+    "start": 8.180469,
+    "end": 9.680472
+  }
+]

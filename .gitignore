@@ -1,0 +1,16 @@
+# private: never publish
+benchmark/staging_PRIVATE/
+benchmark/release/
+benchmark/review_decisions.csv
+benchmark/tools/export_swatch_benchmark.py
+benchmark/tools/build_release.py
+benchmark/DATASHEET_DRAFT.md
+RELEASE_CHECKLIST.md
+report/OUTLINE.md
+node_modules
+**/node_modules
+.DS_Store
+*.aux
+*.log
+*.out
+report/

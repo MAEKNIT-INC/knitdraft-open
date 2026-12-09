@@ -1,0 +1,29 @@
+{
+  "id": "boucle-crewneck",
+  "name": "Boucle Crewneck",
+  "sourceDxf": "source.dxf",
+  "humanMeasurements": "human-measurements.json",
+  "humanResultImage": "human-result.png",
+  "panels": [
+    "Front",
+    "Back",
+    "Sleeve",
+    "Neckband"
+  ],
+  "expectedHumanRows": 50,
+  "measurementContract": "Same panel, dominant axis and projected endpoint interval within 1/32 inch. Perpendicular display offset is not scored.",
+  "manualSteps": [
+    "Panel names",
+    "Region fills",
+    "Color-table names",
+    "Fold Line text"
+  ],
+  "scope": "Generate measurement points only. Source contains prepared panel geometry and human annotation primitives; the generator must run without those primitives.",
+  "sourceRecording": {
+    "fileName": "2026-11-11 17-32-48.mp4",
+    "sha256": "c68ceb1104da86f5ba2465680dbdf4a437ac4284ac098252c54c2ce31b2f3586",
+    "humanFinalFrameSeconds": 631,
+    "storage": "Keep the full recording in the external reference media archive; do not add large movies to Git.",
+    "externalArchiveRelativeToRepo": "../../Research/pattern-cad-references/boucle-crewneck/2026-11-11 17-32-48.mp4"
+  }
+}

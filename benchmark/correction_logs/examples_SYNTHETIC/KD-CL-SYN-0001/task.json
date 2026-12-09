@@ -1,0 +1,25 @@
+{
+ "id": "KD-CL-SYN-0001",
+ "captured": "2026-11",
+ "task_type": "swatch",
+ "gauge": "16gg",
+ "machine_family": "stoll",
+ "calibration": {
+  "bodySwatchSpecsX": 60,
+  "bodySwatchSpecsY": 80,
+  "bodyMeasurementX": 10.2,
+  "bodyMeasurementY": 9.1,
+  "measurementUnit": "cm"
+ },
+ "inputs": {
+  "structure": "single jersey",
+  "yarn": "2/30 cotton"
+ },
+ "outcome": "corrected",
+ "review_minutes": 12,
+ "correction_categories": [
+  "stitch_length"
+ ],
+ "notes": "SYNTHETIC FORMAT EXAMPLE. NOT REAL DATA.",
+ "synthetic": true
+}

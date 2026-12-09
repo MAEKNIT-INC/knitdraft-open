@@ -1,0 +1,23 @@
+{
+ "id": "KD-CL-SYN-0002",
+ "captured": "2026-11",
+ "task_type": "swatch",
+ "gauge": "7gg",
+ "machine_family": "stoll",
+ "calibration": {
+  "bodySwatchSpecsX": 60,
+  "bodySwatchSpecsY": 80,
+  "bodyMeasurementX": 10.2,
+  "bodyMeasurementY": 9.1,
+  "measurementUnit": "cm"
+ },
+ "inputs": {
+  "structure": "2x2 rib",
+  "yarn": "2/12 wool"
+ },
+ "outcome": "accepted_unchanged",
+ "review_minutes": 4,
+ "correction_categories": [],
+ "notes": "SYNTHETIC FORMAT EXAMPLE. NOT REAL DATA.",
+ "synthetic": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@knitdraft/garment-measure",
+  "version": "0.1.0",
+  "description": "Automatic garment points of measure from DXF pattern panels, with needle- and row-scaled outputs for knitting programmers.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": { "test": "vitest run", "typecheck": "tsc --noEmit" },
+  "devDependencies": { "vitest": "^4.0.18", "typescript": "^5" }
+}

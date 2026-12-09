@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "references": [
+    {
+      "id": "boucle-crewneck",
+      "sourceSha256": "3a5d5815ed3e3ba5ceed0be418a0397e76d6c946cfeef77611593127c5b344ca",
+      "humanMeasurementsSha256": "2e3f17cf90150bbe2e69dab89dee14aecbf53f043668b6b36fecd8ba24cc41cc",
+      "requiredHumanRows": 50
+    }
+  ]
+}

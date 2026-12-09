@@ -1,0 +1,5 @@
+KnitDraft open release
+Copyright 2026 MAEKNIT, Inc.
+
+Code (packages/, benchmark/tools/) is licensed under the Apache License 2.0 (LICENSE-CODE-Apache-2.0.txt).
+Data (the benchmark programs, records, and correction logs) is licensed under Creative Commons Attribution 4.0 International (LICENSE-DATA-CC-BY-4.0.txt).
