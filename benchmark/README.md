@@ -1,6 +1,6 @@
 # KnitDraft Swatch Benchmark
 
-The data is published on Zenodo (DOI to be added) as `knitdraft-swatch-v0.1.zip`. Its `DATASHEET.md` describes what is in it, how it was collected, what was removed, and its limits.
+The data is published on Zenodo (https://doi.org/10.5281/zenodo.25028136) as `knitdraft-swatch-v0.1.zip`. Its `DATASHEET.md` describes what is in it, how it was collected, what was removed, and its limits.
 
 Short version: 102 swatch records from a U.S. knitwear development facility, 158 Stoll SINTRAL programs written by expert programmers, the stitch density measured on each knitted swatch, and 56 consecutive revisions between program versions.
 

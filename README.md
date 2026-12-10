@@ -10,7 +10,7 @@ Every new knitted style needs a machine program. Programmers write it from the g
 
 **`packages/swatch-baseline`** is a simple drafting baseline for the swatch benchmark. It drafts each program by retrieving the closest earlier program (same gauge, nearest measured density) and scores the draft against the program the expert accepted.
 
-**The KnitDraft Swatch Benchmark** (on Zenodo, DOI below) holds 158 Stoll SINTRAL programs from 102 production swatches, each paired with its measured stitch density, plus 56 expert revisions between versions. See `benchmark/README.md`.
+**The KnitDraft Swatch Benchmark** ([doi.org/10.5281/zenodo.25028136](https://doi.org/10.5281/zenodo.25028136)) holds 158 Stoll SINTRAL programs from 102 production swatches, each paired with its measured stitch density, plus 56 expert revisions between versions. See `benchmark/README.md`.
 
 **`benchmark/correction_logs/FORMAT.md`** describes the format for logs that pair a drafting agent's program with the version an expert approved. The two folders under `examples_SYNTHETIC` show the format and contain no real data.
 
@@ -23,8 +23,15 @@ python3 packages/swatch-baseline/baseline_retrieval.py path/to/knitdraft-swatch-
 
 ## Links
 
-- Benchmark: DOI to be added
+- Benchmark data: https://doi.org/10.5281/zenodo.25028136
+- This code, archived: https://doi.org/10.5281/zenodo.25028145
 - Technical report: to be added
+
+## Citation
+
+Islam, M. (2026). KnitDraft Swatch Benchmark v0.1. MAEKNIT, Inc. Zenodo. https://doi.org/10.5281/zenodo.25028136
+
+Islam, M. (2026). KnitDraft Open v0.1.0. MAEKNIT, Inc. Zenodo. https://doi.org/10.5281/zenodo.25028145
 
 ## License
 
