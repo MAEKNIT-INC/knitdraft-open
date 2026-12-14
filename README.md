@@ -25,13 +25,15 @@ python3 packages/swatch-baseline/baseline_retrieval.py path/to/knitdraft-swatch-
 
 - Benchmark data: https://doi.org/10.5281/zenodo.25028136
 - This code, archived: https://doi.org/10.5281/zenodo.25028145
-- Technical report: to be added
+- Technical report: https://arxiv.org/abs/2612.17594
 
 ## Citation
 
 Islam, M. (2026). KnitDraft Swatch Benchmark v0.1. MAEKNIT, Inc. Zenodo. https://doi.org/10.5281/zenodo.25028136
 
 Islam, M. (2026). KnitDraft Open v0.1.0. MAEKNIT, Inc. Zenodo. https://doi.org/10.5281/zenodo.25028145
+
+Islam, M. (2026). KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming. arXiv:2612.17594. https://arxiv.org/abs/2612.17594
 
 ## License
 
